@@ -1,4 +1,4 @@
-Welcome to the Airbnb!
+Welcome to the Ashbnb Wiki!
 
 [API Routes Documentation](https://github.com/ashramki96/Airbnb-/wiki/API-Routes)
 
